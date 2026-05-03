@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A Special Invitation</title>
+    <style>
+        body {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            height: 100vh;
+            margin: 0;
+            background-color: #fff0f5;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            text-align: center;
+            overflow: hidden;
+        }
+
+        h1 {
+            color: #d02090;
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+        }
+
+        .message {
+            color: #555;
+            font-size: 1.2rem;
+            margin-bottom: 30px;
+        }
+
+        .container {
+            position: relative;
+            width: 300px;
+            height: 100px;
+        }
+
+        button {
+            padding: 15px 30px;
+            font-size: 1.1rem;
+            border: none;
+            border-radius: 25px;
+            cursor: pointer;
+            transition: transform 0.2s;
+        }
+
+        #yesBtn {
+            background-color: #ff69b4;
+            color: white;
+        }
+
+        #noBtn {
+            background-color: #a9a9a9;
+            color: white;
+            position: absolute;
+            left: 160px;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>hellooo my belelelelel, i just want to ask you on a date</h1>
+    
+    <div class="message">
+        i can’t contain this feeling anymore and i’m going insane<br>
+        <strong>can i take you on a date?</strong>
+    </div>
+
+    <div class="container">
+        <button id="yesBtn" onclick="location.href='https://www.sipandgogh.com/branches/century-mall/sessions'">Yes!</button>
+        <button id="noBtn" onmouseover="moveButton()">no</button>
+    </div>
+
+    <script>
+        function moveButton() {
+            const btn = document.getElementById('noBtn');
+            const x = Math.random() * (window.innerWidth - btn.offsetWidth);
+            const y = Math.random() * (window.innerHeight - btn.offsetHeight);
+            
+            btn.style.position = 'fixed';
+            btn.style.left = x + 'px';
+            btn.style.top = y + 'px';
+        }
+    </script>
+
+</body>
+</html>
